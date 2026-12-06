@@ -20,34 +20,34 @@ export const SADAM_MESSAGES: Record<number, string> = {
 };
 
 export const SADAM_VOICE_FILES: Record<number, string> = {
-  0: '/assets/aistudio/hai_839fb0a5.wav',
-  1: '/assets/aistudio/berpikir_komputasional_adalah_c741c370.wav',
-  2: '/assets/aistudio/ayo_klik_bola_8ce7e581.wav',
-  3: '/assets/aistudio/Ketuk_kotak_besar_6ef5cf99.wav',
-  4: '/assets/aistudio/Lihat_lintasan_bolanya___bola_bergerak_dari_posisi_X___-50_ke_-40_ke_-30_sampai_ke_-20__Berapa_nilai_X_pada_langkah_ke-5__8e5b4ff0.mp3',
-  5: '/assets/aistudio/Jangan_terkecoh_hiasan_lapangan__Ketuk_3_data_yang_benar-benar_penting_untuk_mengarahkan_bola_ke_gawang_75fd8f6d.mp3',
-  6: '/assets/aistudio/Ketuk_kartu_di_kiri_secara_berurutan_dari_Langkah_1_hingga_Langkah_4_untuk_menyusun_Algoritma__762dc4cf.mp3',
-  7: '/assets/aistudio/sentuh_bagian_mana_saja_2ebbc79e.mp3',
-  8: '/assets/aistudio/perhatikan_langkah_persiapan_440dcbb3.mp3',
-  9: '/assets/aistudio/ini_dia_susunan_block_code_604e2ce8.mp3',
-  10: '/assets/aistudio/Sekarang_giliranmu_mempraktikkan_game_dan_mencoba_Tantangan_Mandiri_di_PictoBlox__Semangat__f061bb67.mp3',
-  11: '/assets/aistudio/Selamat__Kamu_sudah_belajar_hebat_hari_ini._Scan_QR_Code_Padlet_untuk_menulis_refleksimu_ya__03f52015.mp3',
+  0:   'assets/aistudio/hai_839fb0a5.wav',
+  1: 'assets/aistudio/berpikir_komputasional_adalah_c741c370.wav',
+  2: 'assets/aistudio/ayo_klik_bola_8ce7e581.wav',
+  3: 'assets/aistudio/Ketuk_kotak_besar_6ef5cf99.wav',
+  4: 'assets/aistudio/Lihat_lintasan_bolanya___bola_bergerak_dari_posisi_X___-50_ke_-40_ke_-30_sampai_ke_-20__Berapa_nilai_X_pada_langkah_ke-5__8e5b4ff0.mp3',
+  5: 'assets/aistudio/Jangan_terkecoh_hiasan_lapangan__Ketuk_3_data_yang_benar-benar_penting_untuk_mengarahkan_bola_ke_gawang_75fd8f6d.mp3',
+  6: 'assets/aistudio/Ketuk_kartu_di_kiri_secara_berurutan_dari_Langkah_1_hingga_Langkah_4_untuk_menyusun_Algoritma__762dc4cf.mp3',
+  7: 'assets/aistudio/sentuh_bagian_mana_saja_2ebbc79e.mp3',
+  8: 'assets/aistudio/perhatikan_langkah_persiapan_440dcbb3.mp3',
+  9: 'assets/aistudio/ini_dia_susunan_block_code_604e2ce8.mp3',
+  10: 'assets/aistudio/Sekarang_giliranmu_mempraktikkan_game_dan_mencoba_Tantangan_Mandiri_di_PictoBlox__Semangat__f061bb67.mp3',
+  11: 'assets/aistudio/Selamat__Kamu_sudah_belajar_hebat_hari_ini._Scan_QR_Code_Padlet_untuk_menulis_refleksimu_ya__03f52015.mp3',
 };
 
 export const DEKOMPOSISI_VOICE_FILES: Record<number, string> = {
-  1: '/assets/aistudio/Saat_bendera_hijau_diklik_5abad503.wav',
-  2: '/assets/aistudio/Bola_digeser_bolak-balik_menggunakan_blok_forever_dan_repeat_20._c493d78d.mp3',
-  3: '/assets/aistudio/Saat_bola_diklik__when_this_sprite_clicked___bola_meluncur_menuju_gawang._cbb46d76.mp3',
-  4: '/assets/aistudio/Kita_periksa_apakah_luncuran_bola_berhasil_masuk_tepat_ke_dalam_jaring_gawang._7a9ffe2d.mp3',
+  1: 'assets/aistudio/Saat_bendera_hijau_diklik_5abad503.wav',
+  2: 'assets/aistudio/Bola_digeser_bolak-balik_menggunakan_blok_forever_dan_repeat_20._c493d78d.mp3',
+  3: 'assets/aistudio/Saat_bola_diklik__when_this_sprite_clicked___bola_meluncur_menuju_gawang._cbb46d76.mp3',
+  4: 'assets/aistudio/Kita_periksa_apakah_luncuran_bola_berhasil_masuk_tepat_ke_dalam_jaring_gawang._7a9ffe2d.mp3',
 };
 
 export const FEEDBACK_VOICE_FILES = {
   patternSolved:
-    '/assets/aistudio/Tepat_sekali__Bolanya_bergerak_teratur_dengan_pola__10_sampai_ke_X___-10__a26f39eb.mp3',
+    'assets/aistudio/Tepat_sekali__Bolanya_bergerak_teratur_dengan_pola__10_sampai_ke_X___-10__a26f39eb.mp3',
   abstractionSolved:
-    '/assets/aistudio/Hebat__Kamu_sudah_menerapkan_Abstraksi_dengan_memilih_data_inti_saja__def428d5.mp3',
+    'assets/aistudio/Hebat__Kamu_sudah_menerapkan_Abstraksi_dengan_memilih_data_inti_saja__def428d5.mp3',
   algorithmSolved:
-    '/assets/aistudio/Mantap__Urutan_algoritma_kamu_sudah_benar_100___fb647b2a.mp3',
+    'assets/aistudio/Mantap__Urutan_algoritma_kamu_sudah_benar_100___fb647b2a.mp3',
 } as const;
 
 export const TEXT_TO_VOICE_FILE: Record<string, string> = {

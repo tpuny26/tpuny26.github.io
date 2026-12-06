@@ -63,7 +63,7 @@ export function Slide7Coordinates({ soundEnabled, onOpenVideoModal }: Slide7Prop
                 className="relative w-[420px] h-[300px] bg-slate-900 rounded-xl overflow-hidden cursor-crosshair border-2 border-slate-300 shadow-inner"
               >
                 <img
-                  src="/assets/aistudio/Screenshot_2026-12-06_at_16.06.59_0207425e.png"
+                  src="assets/aistudio/Screenshot_2026-12-06_at_16.06.59_0207425e.png"
                   alt="Latar lapangan sepak bola dan gawang PictoBlox"
                   className="absolute max-w-none pointer-events-none select-none"
                   style={{
@@ -306,7 +306,7 @@ export function Slide8LoopAndSetup({ soundEnabled }: { soundEnabled: boolean }) 
 
             <div className="col-span-5 h-full flex flex-col items-center justify-center bg-slate-100 rounded-2xl p-2 border-2 border-slate-200">
               <img
-                src="/assets/aistudio/Screenshot_2026-12-06_at_16.06.59_0207425e.png"
+                src="assets/aistudio/Screenshot_2026-12-06_at_16.06.59_0207425e.png"
                 alt="Contoh tampilan panggung lapangan sepak bola di PictoBlox"
                 className="w-full h-auto max-h-[210px] object-contain rounded-xl shadow"
                 referrerPolicy="no-referrer"
@@ -349,7 +349,7 @@ export function Slide9Blocks() {
               1️⃣ Posisi Awal &amp; Klik Bola untuk Menendang
             </div>
             <img
-              src="/assets/aistudio/Screenshot_2026-12-06_at_16.06.59_0207425e.png"
+              src="assets/aistudio/Screenshot_2026-12-06_at_16.06.59_0207425e.png"
               alt="Blok kode when flag clicked go to x 0 y -150 dan when this sprite clicked glide 1 secs to x 0 y 0"
               className="max-h-[310px] w-auto object-contain rounded-xl border border-slate-200"
               referrerPolicy="no-referrer"
@@ -360,7 +360,7 @@ export function Slide9Blocks() {
               2️⃣ Gerak Bola Kiri-Kanan
             </div>
             <img
-              src="/assets/aistudio/Screenshot_2026-12-06_at_16.08.07_43249a45.png"
+              src="assets/aistudio/Screenshot_2026-12-06_at_16.08.07_43249a45.png"
               alt="Blok kode forever dengan repeat 20 change x by -10 dan 10"
               className="max-h-[310px] w-auto object-contain rounded-xl border border-slate-200"
               referrerPolicy="no-referrer"
