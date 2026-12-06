@@ -1,0 +1,6 @@
+{
+  "name": "Belajar Berpikir Komputasional & PictoBlox bersama Sadam",
+  "description": "Media pembelajaran interaktif berbentuk presentasi slide 16:9 untuk Papan Interaktif Digital (PID / Smartboard) bersama maskot Sadam SMP Negeri 126 Jakarta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
