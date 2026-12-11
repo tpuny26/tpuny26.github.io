@@ -1,0 +1,6 @@
+{
+  "name": "CakapNet",
+  "description": "Petualangan interaktif 3D literasi digital 16:9 berdurasi 90 menit untuk siswa SMP dengan eksplorasi jaring laba-laba, simulasi mendalam, ruang praktik lapangan, studi kasus berantai, dan evaluasi akhir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

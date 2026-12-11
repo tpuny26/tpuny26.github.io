@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-stage-frame: #081018;
+  --color-web-deep: #0C1824;
+  --color-web-panel: #102030;
+  --color-web-line: #233B52;
+  --color-web-ink: #F1F5F9;
+  --color-web-muted: #9FB4C8;
+  --color-web-gold: #EAB308;
+  --color-web-silk: #38BDF8;
+
+  --color-canvas: #F6F8FA;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #EDF1F5;
+  --color-hairline: #D8E0E8;
+  --color-ink: #0F172A;
+  --color-ink-secondary: #475569;
+  --color-ink-muted: #64748B;
+  --color-accent: #0369A1;
+  --color-accent-hover: #075985;
+  --color-accent-soft: #E0F2FE;
+
+  --color-safe: #047857;
+  --color-safe-soft: #ECFDF5;
+  --color-warn: #B45309;
+  --color-warn-soft: #FFFBEB;
+  --color-danger: #B91C1C;
+  --color-danger-soft: #FEF2F2;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-stage-frame);
+    color: var(--color-ink);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a {
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-web-silk);
+    outline-offset: 2px;
+  }
+}
+
+@keyframes signalFlow {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.signal-flow-active {
+  stroke-dasharray: 6 6;
+  animation: signalFlow 1.1s linear infinite;
+}
+
+.web-node-marker {
+  position: absolute;
+  top: 0;
+  left: 0;
+  will-change: transform, opacity;
+  pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .signal-flow-active {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-stage {
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    aspect-ratio: auto !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+    background: #FFFFFF !important;
+  }
+}
